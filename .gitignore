@@ -1,0 +1,7 @@
+book/
+target/
+*.log
+
+# Claude Code local config (public repo)
+.claude/
+CLAUDE.md

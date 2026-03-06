@@ -1,0 +1,15 @@
+[book]
+title = "Rust Learning Book"
+authors = ["Alex Wang"]
+language = "en"
+
+[preprocessor]
+
+[preprocessor.mermaid]
+command = "mdbook-mermaid"
+
+[output]
+
+[output.html]
+additional-js = ["mermaid.min.js", "mermaid-init.js"]
+additional-css = ["custom.css"]
