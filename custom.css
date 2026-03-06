@@ -1,0 +1,27 @@
+/* Mermaid 图表：默认撑满内容区域宽度 */
+.mermaid svg {
+    max-width: 100%;
+    height: auto;
+    cursor: zoom-in;
+}
+
+/* 点击放大遮罩层 */
+.mermaid-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    cursor: zoom-out;
+    padding: 2rem;
+}
+
+.mermaid-overlay svg {
+    max-width: 95vw;
+    max-height: 95vh;
+    background: white;
+    border-radius: 8px;
+    padding: 1rem;
+}
